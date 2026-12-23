@@ -1,0 +1,2 @@
+# Exploring-RAG-Embeddings-Vector-Databases-Building-Smarter-AI-Applications-
+One of the biggest challenges with Large Language Models (LLMs) is that they can sometimes generate incorrect or misleading information. This is commonly known as AI hallucination. Even though AI models are powerful, they do not always have access to the latest or specific information needed to answer every question accurately.
