@@ -1,0 +1,40 @@
+# Exploring RAG, Embeddings & Vector Databases: Building Smarter AI Applications 🚀
+
+One of the biggest challenges with Large Language Models (LLMs) is that they can sometimes generate incorrect or misleading information. This is commonly known as **AI hallucination**.
+
+To understand how this problem can be reduced, I explored **Retrieval-Augmented Generation (RAG)**, a technique that allows AI models to retrieve relevant information from external documents before generating an answer.
+
+Throughout this learning journey, I explored important concepts such as embeddings, semantic similarity, document processing, text chunking, and vector databases.
+
+I learned how **embeddings** convert text into numerical representations so that computers can understand and compare the meaning of different sentences. I also explored text chunking, which divides large documents into smaller, meaningful sections to make information retrieval more efficient.
+
+These chunks are then converted into embeddings and stored in a **vector database**, allowing the system to find relevant information based on the meaning of a user's question rather than just matching keywords.
+
+### 💡 Hands-on Project: Chat With Your Documents
+
+The most exciting part of this learning experience was developing a **Chat With Your Documents** application.
+
+The application follows this workflow:
+
+**Document → Chunking → Embeddings → Vector Database → Retrieval → LLM → Answer**
+
+### 🚀 Concrete Project Outcome
+
+The outcome was a document-based AI question-answering application where users can upload their documents and ask questions about their content in natural language.
+
+For example, a user can upload a PDF containing study notes and ask:
+
+- What are the main concepts explained in this document?
+- Summarize the second chapter.
+- Explain a particular topic with examples.
+- Find specific information from the uploaded content.
+
+Instead of manually searching through lengthy documents, the application retrieves relevant sections and passes them to an LLM to generate context-based answers.
+
+This project helped me understand how different AI components work together to create a practical application and gave me hands-on experience with building RAG-based systems.
+
+**Key takeaway:** AI becomes much more useful when it can combine its language capabilities with relevant, external knowledge.
+
+Excited to keep learning, experimenting, and building more real-world AI projects! 🚀
+
+#ArtificialIntelligence #RAG #LLM #Embeddings #VectorDatabase #GenerativeAI #Python #AIProjects #LearningJourney
